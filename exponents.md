@@ -4,9 +4,9 @@
 
 ### Upper bound
 
-- $O(n^{2/3})$ &mdash; Magniez, Santha, Szegedy (2003). [ [ arXiv ](https://arxiv.org/abs/quant-ph/0310134) ]
-- $\widetilde{O}(n^{13/20})$ &mdash; Kintali (September 2026). [ [ preprint ](https://shivakintali.github.io/papers/QGC.pdf) ]
-- $\widetilde{O}(n^{11/17})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026). [ [ arXiv ](https://arxiv.org/abs/2611.05356) ]
+- $O(n^{2/3})$ &mdash; Magniez, Santha, Szegedy (2003). [ [arXiv](https://arxiv.org/abs/quant-ph/0310134) ]
+- $\widetilde{O}(n^{13/20})$ &mdash; Kintali (September 2026). [ [preprint](https://shivakintali.github.io/papers/QGC.pdf) ]
+- $\widetilde{O}(n^{11/17})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026). [ [arXiv](https://arxiv.org/abs/2611.05356) ]
 - $\widetilde{O}(n^{9/14})$ &mdash; Gemini 4 Neon (December 4th, 2026).
 - $\widetilde{O}(n^{5/8})$ &mdash; GPT Astra 6.3 (December 11th, 2026).
 - $\widetilde{O}(n^{49/80})$ &mdash; GPT Astra 6.3 (December 16th, 2026).
@@ -14,19 +14,19 @@
 ### Lower bound
 
 - $\Omega(\sqrt{n})$ &mdash; Folklore.
-- $\Omega(\sqrt{n\log(n)})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026). [ [ arXiv ](https://arxiv.org/abs/2611.05356) ]
+- $\Omega(\sqrt{n\log(n)})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026). [ [arXiv](https://arxiv.org/abs/2611.05356) ]
 
 ## Triangle finding
 
 ### Upper bound
 
 - $O(n^{3/2})$ &mdash; Folklore.
-- $\widetilde{O}(n^{10/7})$ &mdash; Szegedy (2003). [ [ arXiv ](https://arxiv.org/abs/quant-ph/0310107) ]
-- $\widetilde{O}(n^{13/10})$ &mdash; Magniez, Santha, Szegedy (2003). [ [ arXiv ](https://arxiv.org/abs/quant-ph/0310134) ]
-- $O(n^{35/27})$ &mdash; Belovs (2011). [ [ arXiv ](https://arxiv.org/abs/1105.4024) ]
-- $O(n^{9/7})$ &mdash; Lee, Magniez, Santha (2012). [ [ arXiv ](https://arxiv.org/abs/1210.1014) ]
-- $\widetilde{O}(n^{9/7})$ &mdash; Jerrey, Kothari, Magniez (2012). [ [ arXiv ](https://arxiv.org/abs/1210.1199) ]
-- $\widetilde{O}(n^{5/4})$ &mdash; Le Gall (2014). [ [ arXiv ](https://arxiv.org/abs/1407.0085) ]
+- $\widetilde{O}(n^{10/7})$ &mdash; Szegedy (2003). [ [arXiv](https://arxiv.org/abs/quant-ph/0310107) ]
+- $\widetilde{O}(n^{13/10})$ &mdash; Magniez, Santha, Szegedy (2003). [ [arXiv](https://arxiv.org/abs/quant-ph/0310134) ]
+- $O(n^{35/27})$ &mdash; Belovs (2011). [ [arXiv](https://arxiv.org/abs/1105.4024) ]
+- $O(n^{9/7})$ &mdash; Lee, Magniez, Santha (2012). [ [arXiv](https://arxiv.org/abs/1210.1014) ]
+- $\widetilde{O}(n^{9/7})$ &mdash; Jerrey, Kothari, Magniez (2012). [ [arXiv](https://arxiv.org/abs/1210.1199) ]
+- $\widetilde{O}(n^{5/4})$ &mdash; Le Gall (2014). [ [arXiv](https://arxiv.org/abs/1407.0085) ]
 - $O(n^{5/4})$ &mdash; Carette, Laurière, Magniez (2016). [ [arXiv](https://arxiv.org/abs/1609.07786) ]
 - $n^{5/4}/2^{\Omega(\log^*(n))}$ &mdash; Kintali (September 2026). [ [preprint](https://shivakintali.github.io/papers/Quantum-Triangle.pdf) ]
 - $\widetilde{O}(n^{9160/7328}) \approx \widetilde{O}(n^{1.2499})$ &mdash; GPT Astra 6 (December 3rd, 2026).
@@ -40,4 +40,4 @@
 ### Lower bound
 
 - $\Omega(n)$ &mdash; Folklore.
-- $\Omega(n^{13/12})$ &mdash; Cornelissen, Gilani, Zhou (November 2026). [ [ arXiv](https://arxiv.org/abs/2611.06751v1) ]
+- $\Omega(n^{13/12})$ &mdash; Cornelissen, Gilani, Zhou (November 2026). [ [arXiv](https://arxiv.org/abs/2611.06751v1) ]
