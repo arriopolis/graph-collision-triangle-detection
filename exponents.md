@@ -1,0 +1,43 @@
+# Complexities
+
+## Graph collision
+
+### Upper bound
+
+- $O(n^{2/3})$ &mdash; Magniez, Santha, Szegedy (2003). [ [ arXiv ](https://arxiv.org/abs/quant-ph/0310134) ]
+- $\widetilde{O}(n^{13/20})$ &mdash; Kintali (September 2026) [ [ preprint ](https://shivakintali.github.io/papers/QGC.pdf) ]
+- $\widetilde{O}(n^{11/17})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026). [ [ arXiv ](https://arxiv.org/abs/2611.05356) ]
+- $\widetilde{O}(n^{9/14})$ &mdash; Gemini 4 Neon (December 4th, 2026).
+- $\widetilde{O}(n^{5/8})$ &mdash; GPT Astra 6.3 (December 11th, 2026).
+- $\widetilde{O}(n^{49/80})$ &mdash; GPT Astra 6.3 (December 16th, 2026).
+
+### Lower bound
+
+- $\Omega(\sqrt{n})$ &mdash; Folklore.
+- $\Omega(\sqrt{n\log(n)})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026) [ [ arXiv ](https://arxiv.org/abs/2611.05356) ].
+
+## Triangle finding
+
+### Upper bound
+
+- $\widetilde{O}(n^{3/2})$ &mdash; Folklore.
+- $\widetilde{O}(n^{10/7})$ &mdash; Szegedy (2003). [ [ arXiv ](https://arxiv.org/abs/quant-ph/0310107) ]
+- $\widetilde{O}(n^{13/10})$ &mdash; Magniez, Santha, Szegedy (2003). [ [ arXiv ](https://arxiv.org/abs/quant-ph/0310134) ]
+- $\widetilde{O}(n^{35/27})$ &mdash; Belovs (2011). [ [ arXiv ](https://arxiv.org/abs/1105.4024) ]
+- $\widetilde{O}(n^{9/7})$ &mdash; Lee, Magniez, Santha (2012). [ [ arXiv ](https://arxiv.org/abs/1210.1014) ]
+- $\widetilde{O}(n^{9/7})$ &mdash; Jerrey, Kothari, Magniez (2012). [ [ arXiv ](https://arxiv.org/abs/1210.1199) ]
+- $\widetilde{O}(n^{5/4})$ &mdash; Le Gall (2014). [ [ arXiv ](https://arxiv.org/abs/1407.0085) ]
+- $O(n^{5/4})$ &mdash; Carette, Laurière, Magniez (2016). [ [arXiv](https://arxiv.org/abs/1609.07786) ]
+- $O(n^{5/4} \cdot exp(-c\log^*(n)))$ &mdash; Kintali (September 2026). [ [preprint](https://shivakintali.github.io/papers/Quantum-Triangle.pdf) ]
+- $\widetilde{O}(n^{9160/7328}) \approx \widetilde{O}(n^{1.2499})$ &mdash; GPT Astra 6 (December 3rd, 2026).
+- $\widetilde{O}(n^{4505/3614}) \approx \widetilde{O}(n^{1.2465})$ &mdash; GPT Astra 6 (December 3rd, 2026).
+- $\widetilde{O}(n^{10537/8460}) \approx \widetilde{O}(n^{1.2455}$ &mdash; Gemini 4 Neon (December 5th, 2026).
+- $\widetilde{O}(n^{323/260}) \approx \widetilde{O}(n^{1.2423})$ &mdash; GPT Astra 6.3 (December 12th, 2026).
+- $\widetilde{O}(n^{99/80}) \approx \widetilde{O}(n^{1.2375})$ &mdash; GPT Astra 6.3 (December 13th, 2026).
+- $\widetilde{O}(n^{123/100}) \approx \widetilde{O}(n^{1.23})$ &mdash; GPT Astra 6.3 (December 14th, 2026).
+- $\widetilde{O}(n^{9305/7572}) \approx \widetilde{O}(n^{1.2289})$ &mdash; GPT Astra 6.3 (December 15th, 2026).
+
+### Lower bound
+
+- $\Omega(n)$ &mdash; Folklore.
+- $\Omega(n^{13/12})$ &mdash; Cornelissen, Gilani, Zhou (November 2026) [ [ arXiv](https://arxiv.org/abs/2611.06751v1) ].
