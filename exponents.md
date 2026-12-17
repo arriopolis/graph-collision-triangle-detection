@@ -14,7 +14,7 @@
 ### Lower bound
 
 - $\Omega(\sqrt{n})$ &mdash; Folklore.
-- $\Omega(\sqrt{n\log(n)})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026) [ [ arXiv ](https://arxiv.org/abs/2611.05356) ].
+- $\Omega(\sqrt{n\log(n)})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026). [ [ arXiv ](https://arxiv.org/abs/2611.05356) ]
 
 ## Triangle finding
 
@@ -40,4 +40,4 @@
 ### Lower bound
 
 - $\Omega(n)$ &mdash; Folklore.
-- $\Omega(n^{13/12})$ &mdash; Cornelissen, Gilani, Zhou (November 2026) [ [ arXiv](https://arxiv.org/abs/2611.06751v1) ].
+- $\Omega(n^{13/12})$ &mdash; Cornelissen, Gilani, Zhou (November 2026). [ [ arXiv](https://arxiv.org/abs/2611.06751v1) ]
