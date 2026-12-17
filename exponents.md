@@ -5,7 +5,7 @@
 ### Upper bound
 
 - $O(n^{2/3})$ &mdash; Magniez, Santha, Szegedy (2003). [ [ arXiv ](https://arxiv.org/abs/quant-ph/0310134) ]
-- $\widetilde{O}(n^{13/20})$ &mdash; Kintali (September 2026) [ [ preprint ](https://shivakintali.github.io/papers/QGC.pdf) ]
+- $\widetilde{O}(n^{13/20})$ &mdash; Kintali (September 2026). [ [ preprint ](https://shivakintali.github.io/papers/QGC.pdf) ]
 - $\widetilde{O}(n^{11/17})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026). [ [ arXiv ](https://arxiv.org/abs/2611.05356) ]
 - $\widetilde{O}(n^{9/14})$ &mdash; Gemini 4 Neon (December 4th, 2026).
 - $\widetilde{O}(n^{5/8})$ &mdash; GPT Astra 6.3 (December 11th, 2026).
