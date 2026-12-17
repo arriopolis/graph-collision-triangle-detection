@@ -28,7 +28,7 @@
 - $\widetilde{O}(n^{9/7})$ &mdash; Jerrey, Kothari, Magniez (2012). [ [ arXiv ](https://arxiv.org/abs/1210.1199) ]
 - $\widetilde{O}(n^{5/4})$ &mdash; Le Gall (2014). [ [ arXiv ](https://arxiv.org/abs/1407.0085) ]
 - $O(n^{5/4})$ &mdash; Carette, Laurière, Magniez (2016). [ [arXiv](https://arxiv.org/abs/1609.07786) ]
-- $n^{5/4}/2^{-\Omega(\log^*(n))}$ &mdash; Kintali (September 2026). [ [preprint](https://shivakintali.github.io/papers/Quantum-Triangle.pdf) ]
+- $n^{5/4}/2^{\Omega(\log^*(n))}$ &mdash; Kintali (September 2026). [ [preprint](https://shivakintali.github.io/papers/Quantum-Triangle.pdf) ]
 - $\widetilde{O}(n^{9160/7328}) \approx \widetilde{O}(n^{1.2499})$ &mdash; GPT Astra 6 (December 3rd, 2026).
 - $\widetilde{O}(n^{4505/3614}) \approx \widetilde{O}(n^{1.2465})$ &mdash; GPT Astra 6 (December 3rd, 2026).
 - $\widetilde{O}(n^{10537/8460}) \approx \widetilde{O}(n^{1.2455}$ &mdash; Gemini 4 Neon (December 5th, 2026).
