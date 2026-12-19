@@ -42,4 +42,4 @@
 ### Lower bound
 
 - $\Omega(n)$ &mdash; Folklore.
-- $\Omega(n^{13/12})$ &mdash; Cornelissen, Gilani, Zhou (November 2026). [ [arXiv](https://arxiv.org/abs/2611.06751v1) ]
+- $\Omega(n^{13/12}) \approx \Omega(n^{1.0833})$ &mdash; Cornelissen, Gilani, Zhou (November 2026). [ [arXiv](https://arxiv.org/abs/2611.06751v1) ]
