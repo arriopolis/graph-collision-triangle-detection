@@ -32,7 +32,7 @@
 - $\widetilde{O}(n^{5/4}) = \widetilde{O}(n^{1.25})$ &mdash; Le Gall (2014). [ [arXiv](https://arxiv.org/abs/1407.0085) ]
 - $O(n^{5/4}) = O(n^{1.25})$ &mdash; Carette, Lauri&egrave;re, Magniez (2016). [ [arXiv](https://arxiv.org/abs/1609.07786) ]
 - $n^{5/4}/2^{\Omega(\log^*(n))}$ &mdash; Kintali (September 2026). [ [preprint](https://shivakintali.github.io/papers/Quantum-Triangle.pdf) ]
-- $\widetilde{O}(n^{9160/7328}) \approx \widetilde{O}(n^{1.2499})$ &mdash; GPT Astra 6 (December 3rd, 2026).
+- $\widetilde{O}(n^{9160/7328}) \approx \widetilde{O}(n^{1.2499})$ &mdash; GPT Astra 6 (December 3rd, 2026) [ [arXiv](https://arxiv.org/abs/2612.35061) ].
 - $\widetilde{O}(n^{4505/3614}) \approx \widetilde{O}(n^{1.2465})$ &mdash; GPT Astra 6 (December 3rd, 2026).
 - $\widetilde{O}(n^{10537/8460}) \approx \widetilde{O}(n^{1.2455})$ &mdash; Gemini 4 Neon (December 5th, 2026).
 - $\widetilde{O}(n^{323/260}) \approx \widetilde{O}(n^{1.2423})$ &mdash; GPT Astra 6.3 (December 12th, 2026).
