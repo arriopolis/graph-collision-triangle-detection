@@ -45,6 +45,7 @@
 - $\widetilde{O}(n^{367/300}) \approx \widetilde{O}(n^{1.2233})$ &mdash; GPT Astra 6.3 (December 22nd, 2026).
 - $\widetilde{O}(n^{83/68}) \approx \widetilde{O}(n^{1.2206})$ &mdash; GPT Astra 6.3 (December 24th, 2026).
 - $\widetilde{O}(n^{825/676}) \approx \widetilde{O}(n^{1.2204})$ &mdash; Collaboration between Claude Fable 5.2, GPT Astra 6.3 and Gemini Neon (December 25th, 2026).
+- $\widetilde{O}(n^{327/268}) \approx \widetilde{O}(n^{1.2201})$ &mdash; Collaboration between Claude Fable 5.2, GPT Astra 6.3 and Gemini Neon (December 26th, 2026).
 
 ### Lower bound
 
