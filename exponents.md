@@ -19,6 +19,8 @@
 
 - $\Omega(\sqrt{n})$ &mdash; Folklore.
 - $\Omega(\sqrt{n\log(n)})$ &mdash; Cornelissen, Gilani, Kintali, Le Gall, Patro, Zhou (November 2026). [ [arXiv](https://arxiv.org/abs/2611.05356) ]
+- $\Omega(n^{35/69}) \approx \Omega(n^{0.5072})$ &mdash; GPT Astra 6.3 (December 26th, 2026).
+- $\widetilde{\Omega}(n^{67/126}) \approx \widetilde{\Omega}(n^{0.5317})$ &mdash; GPT Astra 6.3 (December 27th, 2026).
 
 ## Triangle finding
 
