@@ -15,6 +15,7 @@
 - $\widetilde{O}(n^{1519/2538}) \approx \widetilde{O}(n^{0.5985})$ &mdash; GPT Astra 6.3 (December 22nd, 2026).
 - $n^{61/102 + o(1)} \approx n^{0.5980 + o(1)}$ &mdash; GPT Astra 6.3 (December 27th, 2026).
 - $n^{46/77 + o(1)} \approx n^{0.5974 + o(1)}$ &mdash; GPT Astra 6.3 (December 30th, 2026).
+- $n^{43/72 + o(1)} \approx n^{0.5972 + o(1)}$ &mdash; GPT Astra 6.3 (December 31st, 2026).
 
 ### Lower bound
 
