@@ -17,6 +17,7 @@
 - $n^{46/77 + o(1)} \approx n^{0.5974 + o(1)}$ &mdash; GPT Astra 6.3 (December 30th, 2026).
 - $n^{43/72 + o(1)} \approx n^{0.5972 + o(1)}$ &mdash; GPT Astra 6.3 (December 31st, 2026).
 - $n^{1299/2058 + o(1)} \approx n^{0.5972 + o(1)}$ &mdash; GPT Astra 6.3 (January 1st, 2027).
+- $n^{34/57 + o(1)} \approx n^{0.5965 + o(1)}$ &mdash; GPT Astra 6.3 (January 2nd, 2027).
 
 ### Lower bound
 
